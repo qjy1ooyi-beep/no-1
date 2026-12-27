@@ -40,3 +40,12 @@
 - [qBittorrent](https://github.com/qbittorrent/qBittorrent) — BT下载无广告
 - [Motrix](https://github.com/agalwood/Motrix) — 全能下载器
 - [Bitwarden](https://github.com/bitwarden/clients) — 密码管理器
+
+## 写代码做视频
+- [Remotion](https://github.com/remotion-dev/remotion) — 用 React 写代码做视频，现在最火，字幕/图表/批量生成视频神器
+- [Manim](https://github.com/ManimCommunity/manim) — 3Blue1Brown 的数学动画引擎，公式图形动画天花板
+- [Motion Canvas](https://github.com/motion-canvas/motion-canvas) — TypeScript 做动画，实时预览，适合讲解类视频
+- [MoviePy](https://github.com/Zulko/moviepy) — Python 剪视频，简单粗暴
+- [FFmpeg](https://github.com/FFmpeg/FFmpeg) — 底层音视频处理，我做万古神帝视频就靠它合成
+- [OpenCV](https://github.com/opencv/opencv) — 计算机视觉，抠图/跟踪/特效
+- [rembg](https://github.com/danielgatis/rembg) — AI 一键抠图，我刚用它给人物分层
