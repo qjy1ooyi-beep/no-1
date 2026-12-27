@@ -55,3 +55,26 @@
 - [CogVideoX](https://github.com/zai-org/CogVideo) — 智谱开源文生视频/图生视频
 - [LTX-Video](https://github.com/Lightricks/LTX-Video) — 开源真视频生成，速度快
 - [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) — 腾讯混元开源视频生成
+
+## AI Agent / 自动化（我干活能用的）
+- [browser-use](https://github.com/browser-use/browser-use) — 让AI操作浏览器，12.4万星
+- [LangChain](https://github.com/langchain-ai/langchain) — Agent开发框架，15万星
+- [n8n](https://github.com/n8n-io/n8n) — 工作流自动化，21.6万星
+- [Dify](https://github.com/langgenius/dify) — AI应用/RAG平台，16.4万星
+- [Crawl4AI](https://github.com/unclecode/crawl4ai) — 网页抓取转Markdown给AI读，8.9万星
+- [Playwright](https://github.com/microsoft/playwright) — 浏览器自动化/测试，10.4万星
+- [MCP Servers](https://github.com/modelcontextprotocol/servers) — 官方MCP工具集，给AI接各种服务
+
+## 本地AI / 绘图
+- [Ollama](https://github.com/ollama/ollama) — 本地跑大模型，19.2万星
+- [Open WebUI](https://github.com/open-webui/open-webui) — 本地模型界面，16.2万星
+- [ComfyUI](https://github.com/Comfy-Org/ComfyUI) — AI绘图/视频工作流，15.3万星
+- [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) — AI绘图经典界面，16.6万星
+- [Whisper](https://github.com/openai/whisper) — 语音转文字，11.6万星
+
+## 下载 / 处理
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — 万能视频下载，21.9万星
+- [FFmpeg](https://github.com/FFmpeg/FFmpeg) — 音视频处理，7.1万星
+
+## 股票数据
+- [AKShare](https://github.com/akfamily/akshare) — A股数据接口，2.4万星
