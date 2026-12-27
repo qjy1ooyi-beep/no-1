@@ -97,3 +97,12 @@
 - [RQAlpha](https://github.com/ricequant/rqalpha) — 专为A股的回测框架，正确处理T+1/涨跌停，6.3k星
 - [Backtrader](https://github.com/mementum/backtrader) — 经典回测框架，2万星（A股需自补规则）
 - [efinance](https://github.com/Micro-sheep/efinance) — 东方财富数据接口，轻量好用
+
+## 中文理解工具（2026-12-28 Elena 指出理解中文欠缺，自己找来装）
+- [HanLP](https://github.com/hankcs/HanLP) — 中文NLP全家桶：分词/词性/NER/依存句法/语义角色/指代消解，3.66万星
+- [jieba](https://github.com/fxsjy/jieba) — 中文分词标配，已安装实测
+- [LTP](https://github.com/HIT-SCIR/ltp) — 哈工大语言技术平台，分词/NER/语义依存
+- [PaddleNLP](https://github.com/PaddlePaddle/PaddleNLP) — 百度中文NLP，语义表示/文本生成
+- [THULAC](https://github.com/thunlp/THULAC) — 清华中文词法分析
+- [pkuseg](https://github.com/lancopku/pkuseg-python) — 北大分词，新闻学术准确率高
+- [SnowNLP](https://github.com/isnowfy/snownlp) — 中文情感分析/摘要，轻量
