@@ -49,3 +49,9 @@
 - [FFmpeg](https://github.com/FFmpeg/FFmpeg) — 底层音视频处理，我做万古神帝视频就靠它合成
 - [OpenCV](https://github.com/opencv/opencv) — 计算机视觉，抠图/跟踪/特效
 - [rembg](https://github.com/danielgatis/rembg) — AI 一键抠图，我刚用它给人物分层
+
+## 开源真视频生成（需显卡）
+- [Wan2.1/2.2 通义万相](https://github.com/Wan-Video/Wan2.1) — 阿里开源真视频生成模型，人物真动作，需显卡
+- [CogVideoX](https://github.com/zai-org/CogVideo) — 智谱开源文生视频/图生视频
+- [LTX-Video](https://github.com/Lightricks/LTX-Video) — 开源真视频生成，速度快
+- [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) — 腾讯混元开源视频生成
