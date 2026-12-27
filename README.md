@@ -106,3 +106,6 @@
 - [THULAC](https://github.com/thunlp/THULAC) — 清华中文词法分析
 - [pkuseg](https://github.com/lancopku/pkuseg-python) — 北大分词，新闻学术准确率高
 - [SnowNLP](https://github.com/isnowfy/snownlp) — 中文情感分析/摘要，轻量
+
+> 实测结论（2026-12-28）：jieba能装能跑（分词），但治不了大模型理解范围的问题——理解靠我自己想透，工具只是辅助。HanLP/LTP/PaddleNLP未实测，不装破烂。
+> 数据源实测：AKShare龙虎榜/跌停池 ✅能用；东财全市场push2 ⚠️限流；新浪全市场 ❌挂；baostock ❌连不上；efinance全市场 ❌挂；mootdx ❌服务器选不出；腾讯全市场 ⚠️能用但慢（约9分钟）。
