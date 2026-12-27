@@ -1,0 +1,32 @@
+# Finance and data
+akshare
+baostock
+duckdb
+polars
+statsmodels
+pyarrow
+pandas
+# Media
+moviepy
+opencv-python
+pydub
+scenedetect
+pysubs2
+soundfile
+# Chinese text and web pages
+jieba
+rapidfuzz
+beautifulsoup4
+markdownify
+# Visualization, documents and spreadsheets
+plotly
+openpyxl
+xlsxwriter
+pymupdf
+python-docx
+python-pptx
+qrcode[pil]
+# Development
+rich
+pytest
+ruff
