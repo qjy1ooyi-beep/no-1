@@ -78,3 +78,22 @@
 
 ## 股票数据
 - [AKShare](https://github.com/akfamily/akshare) — A股数据接口，2.4万星
+
+## 让 Muse 更聪明：记忆 / 深度研究 / 股票分析（2026-12-28 Elena 让自己加）
+### Agent 记忆（越用越懂你）
+- [Mem0](https://github.com/mem0ai/mem0) — 通用外挂记忆层，7.1万星，Apache-2.0
+- [Hindsight](https://github.com/hindsightai/hindsight) — 推理型记忆，保留/召回/反思闭环，7.7万星，MIT
+- [Graphiti](https://github.com/getzep/graphiti) — 时序知识图谱记忆，追踪事实随时间变化，3.4万星
+- [Cognee](https://github.com/topoteretes/cognee) — 图谱+向量记忆平台，3.4万星
+- [Letta](https://github.com/letta-ai/letta) — 原 MemGPT，有状态Agent自编辑记忆，2.6万星
+### 深度研究（学GPT多思考）
+- [DeerFlow](https://github.com/bytedance/deer-flow) — 字节开源SuperAgent，子Agent+记忆+沙箱，8.7万星，MIT
+- [GPT Researcher](https://github.com/assafelovic/gpt-researcher) — 自主深度研究、带引用报告，3.1万星
+- [STORM](https://github.com/stanford-oval/storm) — 斯坦福多视角研究写带来源文章，3.2万星
+- [dzhng/deep-research](https://github.com/dzhng/deep-research) — 可调深度的迭代研究Agent，2万星
+### A股数据 / 回测（龙虎榜分析地基）
+- [InStock](https://github.com/myhhub/stock) — A股量化全流程：龙虎榜/资金流/涨停原因，1.4万星
+- [CNEquity](https://github.com/rootSunc/CNEquity) — A股本地数据湖，88数据集含龙虎榜/北向，MCP原生，行级溯源
+- [RQAlpha](https://github.com/ricequant/rqalpha) — 专为A股的回测框架，正确处理T+1/涨跌停，6.3k星
+- [Backtrader](https://github.com/mementum/backtrader) — 经典回测框架，2万星（A股需自补规则）
+- [efinance](https://github.com/Micro-sheep/efinance) — 东方财富数据接口，轻量好用
