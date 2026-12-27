@@ -31,7 +31,17 @@ def main():
         run(python, "-m", "ensurepip")
         run(python, "-m", "pip", "install", "-r", "requirements.txt")
         run(python, "-m", "pip", "check")
-    run(python, "-m", "ruff", "check", "install.py", "test_tools.py")
+    run(
+        python,
+        "-m",
+        "ruff",
+        "check",
+        "install.py",
+        "test_tools.py",
+        "turnover.py",
+        "fetch_daily.py",
+        "media_info.py",
+    )
     run(python, "-m", "pytest", "-q", "test_tools.py")
     print("共享工具已就绪，解释器路径为", python)
 
