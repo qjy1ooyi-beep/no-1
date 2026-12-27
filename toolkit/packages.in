@@ -30,3 +30,25 @@ qrcode[pil]
 rich
 pytest
 ruff
+# Trading calendars, table import and visualization
+exchange-calendars
+python-calamine
+altair
+vl-convert-python
+# Validation, language, PDF and image comparison
+jsonschema
+opencc-python-reimplemented
+pypdf
+ImageHash
+# Media inspection, audio, subtitles
+av
+pyloudnorm
+soxr
+mutagen
+srt
+# Data analysis, Chinese text and documents
+scikit-learn
+ta
+reportlab
+docx2txt
+pypinyin
